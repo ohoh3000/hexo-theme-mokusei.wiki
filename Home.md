@@ -1,1 +1,2 @@
-Welcome to the hexo-theme-mokusei wiki!
+# 快速上手
+dadsa
