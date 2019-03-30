@@ -9,3 +9,5 @@ cd themes/mokusei
 git pull
 ```
 ## 列表
+
+* [配置文件](https://github.com/shijuuu/hexo-theme-mokusei/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
