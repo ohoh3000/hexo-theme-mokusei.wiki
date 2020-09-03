@@ -1,3 +1,4 @@
+```
 # 站点设置
 name: mokusei  
 description: This is a hexo theme 
@@ -70,3 +71,4 @@ comment:
 
 # 粒子特效开关
 ifsparticle:  1
+```
